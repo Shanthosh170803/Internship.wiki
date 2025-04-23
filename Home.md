@@ -1,4 +1,3 @@
-# DAY-1
 # StreamAPI:
 
 It is a sequence of elements, processed using operation like filter(),map(),etc. It doesn't store data but performs computation on it. List of operations that are pipelined one after the other to complete one operation
